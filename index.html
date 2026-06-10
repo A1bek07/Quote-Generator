@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ky">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мотивация генератору</title>
+    <style>
+      body {
+        font-family: "Georgia", serif;
+        background: #f0f3f4;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+      .card {
+        background: white;
+        padding: 40px;
+        border-radius: 12px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+        text-align: center;
+        max-width: 500px;
+        width: 90%;
+      }
+      p {
+        font-size: 1.4rem;
+        color: #34495e;
+        font-style: italic;
+        line-height: 1.6;
+      }
+      button {
+        background: #3498db;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 25px;
+        font-size: 1rem;
+        cursor: pointer;
+        margin-top: 20px;
+        transition: 0.2s;
+      }
+      button:hover {
+        background: #2980b9;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <p id="quote">"Ийгиликтин сыры — баштоодо."</p>
+      <button onclick="getNewQuote()">Жаңы сөз чыгаруу</button>
+    </div>
+
+    <script>
+      const quotes = [
+        '"Ийгиликтин сыры — баштоодо."',
+        '"Кыйынчылыктар сени күчтүү кылат."',
+        '"Бүгүн жасаган ишиң, эртеңки келечегиңди аныктайт."',
+        '"Убакытты текке кетирбе, ал кайра кайтпайт."',
+        '"Чоң максаттарга кичинекей кадамдар менен жетүүгө болот."',
+      ];
+      function getNewQuote() {
+        const randomIndex = Math.floor(Math.random() * quotes.length);
+        document.getElementById("quote").innerText = quotes[randomIndex];
+      }
+    </script>
+  </body>
+</html>
